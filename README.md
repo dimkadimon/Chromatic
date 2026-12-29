@@ -30,7 +30,9 @@ verified exhaustively.
 
 ## Paper
 
-- [`paper/main.tex`](paper/main.tex) — arXiv source (LaTeX, `amsart`; compile with `pdflatex`).
+- [`paper/main.pdf`](paper/main.pdf) — **the compiled paper** (6 pages).
+- [`paper/main.tex`](paper/main.tex) — arXiv source (LaTeX, `amsart`; compile with `pdflatex` or
+  `tectonic -X compile main.tex`).
 - [`paper/PAPER.md`](paper/PAPER.md) — the same content in Markdown, for reading here.
 - [`results/REPORT.md`](results/REPORT.md) — the full technical report (dimensions 3, 4 and 5, plus
   the structural obstructions).

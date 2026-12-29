@@ -1,5 +1,5 @@
-% Exact chromatic numbers for contact graphs of congruent sphere packings
-% arXiv-ready LaTeX source.  Compile with pdflatex (amsart).
+% Exact chromatic numbers for sphere-packing contact graphs
+% arXiv-ready LaTeX source.  Compile with pdflatex, or with tectonic: tectonic -X compile main.tex
 \documentclass[11pt]{amsart}
 \usepackage{amsmath,amssymb,amsthm}
 \usepackage{booktabs}
@@ -18,10 +18,10 @@
 \newcommand{\chic}{\chi_{\mathrm{c}}}
 \newcommand{\Q}{\mathbb{Q}}
 
-\title[Exact chromatic numbers in dimensions 4 and 22]
-{Exact chromatic numbers for contact graphs of\\ congruent sphere packings in dimensions 4 and 22}
+\title[Exact chromatic numbers for sphere-packing contact graphs]
+{Exact chromatic numbers for sphere-packing contact graphs}
 
-\author{D.~Kamenetsky}
+\author{Dmitry Kamenetsky}
 \date{December 2026}
 
 \begin{document}
@@ -32,13 +32,14 @@ congruent unit spheres in $\R^d$. We determine two new exact values for specific
 (i) There is a packing of $100$ congruent unit spheres in $\R^{22}$ whose contact graph has
 chromatic number \emph{exactly} $50$; the largest bound at $d=22$ that we are aware of is $45$, and for this very graph the literature records only Hoffman's bound $80/3\approx26.7$.
 (ii) There is a packing of $11$ congruent unit spheres in $\R^4$ whose contact graph has
-chromatic number \emph{exactly} $6$; dimension $4$ is absent from every published table, where only
-the lifted value $5$ is available. Both results rest on one elementary pivot: a packing with no
+chromatic number \emph{exactly} $6$; dimension $4$ is absent from the published tables we
+consulted, where only the lifted value $5$ is available. Both results rest on one elementary pivot: a packing with no
 independent triple has $\chi\ge\lceil n/2\rceil$. In (i) the packing comes from the Higman--Sims
 graph and is two-distance with rational coordinates, so the pivot applies with no computation; in
 (ii) it comes from the $600$-cell with an apex attached to each of its $600$ regular simplices of
 side $1$, and the pivot is met by an explicit reduction. All certificates are exact---rational
-arithmetic in (i), arithmetic in $\Q(\sqrt5)$ in (ii)---and are machine-checked.
+arithmetic in (i), arithmetic in $\Q(\sqrt5)$ in (ii)---and are machine-checked. Code and
+certificates are available at \url{https://github.com/dimkadimon/Chromatic}.
 \end{abstract}
 
 \maketitle

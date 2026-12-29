@@ -1,6 +1,6 @@
-# Exact chromatic numbers for contact graphs of congruent sphere packings in dimensions 4 and 22
+# Exact chromatic numbers for sphere-packing contact graphs
 
-*D. Kamenetsky — December 2026 — arXiv source: [`main.tex`](main.tex)*
+*Dmitry Kamenetsky — December 2026 — arXiv source: [`main.tex`](main.tex) · compiled: [`main.pdf`](main.pdf)*
 
 ---
 
@@ -14,14 +14,15 @@ graph has chromatic number **exactly 50**. The largest previously published lowe
 is 45; for this very graph the literature records only Hoffman's bound $80/3 \approx 26.7$.
 
 **(ii)** There is a packing of **11 congruent unit spheres in $\mathbb{R}^4$** whose contact graph
-has chromatic number **exactly 6**. Dimension 4 is absent from every published table, where only
-the lifted value 5 is available.
+has chromatic number **exactly 6**. Dimension 4 is absent from the published tables we consulted,
+where only the lifted value 5 is available.
 
 Both rest on one elementary pivot: a packing with no independent triple has
 $\chi \ge \lceil n/2\rceil$. In (i) the packing is two-distance with rational coordinates, so the
 pivot applies with no search; in (ii) it comes from the 600-cell with an apex on each of its 600
 regular simplices, and the pivot is met by an explicit reduction. All certificates are exact —
-rational arithmetic in (i), $\mathbb{Q}(\sqrt5)$ in (ii) — and machine-checked.
+rational arithmetic in (i), $\mathbb{Q}(\sqrt5)$ in (ii) — and machine-checked. Code and
+certificates: <https://github.com/dimkadimon/Chromatic>.
 
 ---
 
