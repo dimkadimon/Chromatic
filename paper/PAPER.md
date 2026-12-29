@@ -201,6 +201,15 @@ bounds over a range of dimensions.
 (b) The upper side: nothing here constrains $\chi_c(d)$ from above, and the bound
 $\chi_c(d) \le \kappa(d) + 1$ from the kissing number is far away. Whether $\chi_c(4) = 6$ is open.
 
+(c) *Relation to $\chi(\mathbb{R}^d)$.* A set with $\alpha = 2$ gives
+$\chi(\mathbb{R}^d) \ge \lceil n/2 \rceil$ with no packing hypothesis, so Theorems A and B also
+give $\chi(\mathbb{R}^{22}) \ge 50$ and $\chi(\mathbb{R}^4) \ge 6$. Both are far below the
+classical bounds ($9 \le \chi(\mathbb{R}^4)$; $(1.239\ldots+o(1))^d \le \chi(\mathbb{R}^d)$),
+and necessarily so: an almost-equidistant set is a Rogers $(M,2,1)$-critical configuration, and
+since $f(d) = O(d^{4/3})$ that method is capped at $O(d^{4/3})$ — subexponential against the
+exponential lower bounds. The results above concern the packing model $\chi_c$, not the
+Hadwiger–Nelson problem.
+
 ## References
 
 1. M. Balko, A. Pór, M. Scheucher, K. Swanepoel, P. Valtr, *Almost-equidistant sets*, Graphs and

@@ -38,6 +38,9 @@ verified exhaustively.
   the structural obstructions).
 - [`results/SRG_ROUTE.md`](results/SRG_ROUTE.md) — the strongly-regular-graph route in detail.
 - [`results/NOVELTY.md`](results/NOVELTY.md) — what is new, what is folklore, and how to frame it.
+- [`results/GENERAL_RD.md`](results/GENERAL_RD.md) — the relation to χ(ℝ^d) (Hadwiger–Nelson): why
+  the α = 2 device is the classical (M, D, δ)-critical-configuration method and why it is capped at
+  O(d^{4/3}) against the exponential lower bounds.
 
 ## Reproduce
 
