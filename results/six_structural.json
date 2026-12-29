@@ -1,0 +1,84 @@
+{
+ "double_apex_scheme": "geometrically impossible: the common neighbourhood of two spheres is a circle and a graph on a circle has chromatic number <= 3",
+ "palette_obstruction": [
+  {
+   "distance": 0.5,
+   "circle_radius": 0.9682458365518543,
+   "max_common_neighbours": 5,
+   "can_force_equality_in_5_colouring": true
+  },
+  {
+   "distance": 1.0,
+   "circle_radius": 0.8660254037844386,
+   "max_common_neighbours": 5,
+   "can_force_equality_in_5_colouring": true
+  },
+  {
+   "distance": 1.2,
+   "circle_radius": 0.8,
+   "max_common_neighbours": 4,
+   "can_force_equality_in_5_colouring": true
+  },
+  {
+   "distance": 1.4142135623730951,
+   "circle_radius": 0.7071067811865475,
+   "max_common_neighbours": 4,
+   "can_force_equality_in_5_colouring": true
+  },
+  {
+   "distance": 1.5,
+   "circle_radius": 0.6614378277661477,
+   "max_common_neighbours": 3,
+   "can_force_equality_in_5_colouring": false
+  },
+  {
+   "distance": 1.632993161855452,
+   "circle_radius": 0.5773502691896258,
+   "max_common_neighbours": 3,
+   "can_force_equality_in_5_colouring": false
+  },
+  {
+   "distance": 1.8,
+   "circle_radius": 0.4358898943540673,
+   "max_common_neighbours": 2,
+   "can_force_equality_in_5_colouring": false
+  },
+  {
+   "distance": 2.0,
+   "circle_radius": 0.0,
+   "max_common_neighbours": 0,
+   "can_force_equality_in_5_colouring": false
+  }
+ ],
+ "link_circle_witness": {
+  "max_over_positions_of_min_distance_to_T": 0.5772717315196463,
+  "argmax_angle": 5.236144827762079,
+  "feasible": false,
+  "note": "the best possible witness point is at distance 0.577272 from the nearest vertex of T_j, which is < 1"
+ },
+ "k4_common_neighbour": {
+  "side_length": 2.0,
+  "circumradius": 1.224744871391589,
+  "circumradius_exact": "sqrt(6)/2",
+  "equals_one": false,
+  "theorem": "no sphere of a marble graph can be tangent to all four vertices of a K4, so the 'two apexes over a K4' 5-colour equality gadget does not exist"
+ },
+ "k4_forcing_mechanism": {
+  "mechanism": "K4 = four mutually tangent spheres; a sphere tangent to all four would be forced onto the fifth colour in every 5-colouring, so two such spheres would be forced equal",
+  "obstruction": "Theorem C: the only point equidistant from the four vertices of a unit regular tetrahedron is its circumcentre, at distance sqrt(6)/4 < 1",
+  "possible": false
+ },
+ "randomised_search": {
+  "trials": 3000,
+  "max_chi": 4,
+  "chi_histogram": {
+   "4": 3000
+  },
+  "smallest_by_chi": {
+   "4": {
+    "n": 12,
+    "edges": 28
+   }
+  }
+ }
+}

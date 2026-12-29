@@ -1,0 +1,42 @@
+{
+ "2": {
+  "best_min_nonstructural": 0.5992421021467423,
+  "chord_error": 9.946424084361638e-08,
+  "worst_pair": [
+   5,
+   7
+  ],
+  "n_points": 9,
+  "valid": false
+ },
+ "3": {
+  "best_min_nonstructural": 0.5907216654059613,
+  "chord_error": 9.999999983634211e-08,
+  "worst_pair": [
+   5,
+   8
+  ],
+  "n_points": 13,
+  "valid": false
+ },
+ "4": {
+  "best_min_nonstructural": 0.8973166265707937,
+  "chord_error": 9.998257710641667e-08,
+  "worst_pair": [
+   11,
+   14
+  ],
+  "n_points": 17,
+  "valid": false
+ },
+ "5": {
+  "best_min_nonstructural": 1.0739271749597146,
+  "chord_error": 9.999998895615647e-08,
+  "worst_pair": [
+   13,
+   16
+  ],
+  "n_points": 21,
+  "valid": true
+ }
+}

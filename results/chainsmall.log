@@ -1,0 +1,9 @@
+==========================================================================
+GENERAL CHAIN: can a 4-link (or 3-link) chain be a valid packing?
+==========================================================================
+  k=2   9 points   best min non-structural distance = 0.599242102   |chord-1| = 9.95e-08   worst pair (5, 7)
+  k=3  13 points   best min non-structural distance = 0.590721665   |chord-1| = 1.00e-07   worst pair (5, 8)
+  k=4  17 points   best min non-structural distance = 0.897316627   |chord-1| = 1.00e-07   worst pair (11, 14)
+  k=5  21 points   best min non-structural distance = 1.073927175   |chord-1| = 1.00e-07   worst pair (13, 16)
+
+  results/chainsmall.json

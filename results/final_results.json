@@ -1,0 +1,1282 @@
+{
+ "definitions": "chi_unit(3) = max chromatic number of the tangency graph of a finite packing of congruent unit spheres in R^3 (a 'marble graph').",
+ "constructions": [
+  {
+   "name": "regular tetrahedron",
+   "n": 4,
+   "edges": 6,
+   "min_distance": 1.0,
+   "chi": 4,
+   "valid_packing": true,
+   "note": ""
+  },
+  {
+   "name": "regular icosahedron",
+   "n": 12,
+   "edges": 30,
+   "min_distance": 1.0,
+   "chi": 4,
+   "valid_packing": true,
+   "note": ""
+  },
+  {
+   "name": "central + cuboctahedron",
+   "n": 13,
+   "edges": 36,
+   "min_distance": 1.0,
+   "chi": 4,
+   "valid_packing": true,
+   "note": "13-sphere kissing configuration"
+  },
+  {
+   "name": "double tetrahedron",
+   "n": 8,
+   "edges": 18,
+   "min_distance": 1.0,
+   "chi": 4,
+   "valid_packing": true,
+   "note": ""
+  },
+  {
+   "name": "tetrahedral helix (16)",
+   "n": 16,
+   "edges": 42,
+   "min_distance": 1.0,
+   "chi": 4,
+   "valid_packing": true,
+   "note": ""
+  },
+  {
+   "name": "FCC 2^3",
+   "n": 13,
+   "edges": 36,
+   "min_distance": 1.0,
+   "chi": 4,
+   "valid_packing": true,
+   "note": ""
+  },
+  {
+   "name": "FCC 4^3",
+   "n": 63,
+   "edges": 240,
+   "min_distance": 1.0,
+   "chi": 4,
+   "valid_packing": true,
+   "note": ""
+  },
+  {
+   "name": "HCP 2^3",
+   "n": 18,
+   "edges": 53,
+   "min_distance": 1.0,
+   "chi": 4,
+   "valid_packing": true,
+   "note": ""
+  },
+  {
+   "name": "HCP 3^3",
+   "n": 27,
+   "edges": 90,
+   "min_distance": 1.0,
+   "chi": 4,
+   "valid_packing": true,
+   "note": ""
+  },
+  {
+   "name": "BCC 2^3",
+   "n": 54,
+   "edges": 125,
+   "min_distance": 1.0,
+   "chi": 2,
+   "valid_packing": true,
+   "note": ""
+  }
+ ],
+ "upper_bound": {
+  "max_strictly_higher_neighbours": 8,
+  "max_height_greedy_colours": 7,
+  "max_clique": 4,
+  "trials": 300,
+  "one_sided_kissing_number": 8,
+  "implied_colour_upper_bound": 9
+ },
+ "five_chromatic_packing": {
+  "construction": "planar 5-link double-tetrahedron chain (exact algebraic coordinates)",
+  "n": 21,
+  "edges": 46,
+  "chi": 5,
+  "min_pairwise_distance": 1.0,
+  "min_nonstructural_distance": 1.074365815616148,
+  "valid_packing": true,
+  "exact_certificate": "results/five_chromatic_certificate.json",
+  "forcing_argument": "each link's triangle T_j together with X_{j-1} and X_j is a K4, so every proper 4-colouring forces colour(X_{j-1}) = colour(X_j); chaining forces all six anchors to share a colour, but |X_0 X_5| = 1 makes X_0 and X_5 adjacent -- contradiction",
+  "explicit_5_colouring": [
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   2,
+   3,
+   4,
+   2,
+   3,
+   4,
+   2,
+   3,
+   4,
+   2,
+   3,
+   4,
+   2,
+   3,
+   4
+  ],
+  "gamma": "2*arcsin(sqrt((5-sqrt(5+sqrt(6)))/8)) = 64.383601995 deg",
+  "L": "2*sqrt(2/3)"
+ },
+ "chain_length_scan": {
+  "2": {
+   "n_points": 9,
+   "n_roots": 1,
+   "roots_deg": [
+    144.340912
+   ],
+   "best_min_nonstructural": 0.599242163,
+   "gamma_deg": 144.34091230386127,
+   "alpha_deg": 0,
+   "worst_pair": [
+    3,
+    6
+   ],
+   "valid_packing": false
+  },
+  "3": {
+   "n_points": 13,
+   "n_roots": 2,
+   "roots_deg": [
+    101.175436,
+    143.724971
+   ],
+   "best_min_nonstructural": 0.590721683,
+   "gamma_deg": 101.17543637905767,
+   "alpha_deg": 60,
+   "worst_pair": [
+    4,
+    7
+   ],
+   "valid_packing": false
+  },
+  "4": {
+   "n_points": 17,
+   "n_roots": 3,
+   "roots_deg": [
+    78.590378,
+    104.477512,
+    161.409622
+   ],
+   "best_min_nonstructural": 0.898117515,
+   "gamma_deg": 78.59037789072913,
+   "alpha_deg": 60,
+   "worst_pair": [
+    8,
+    11
+   ],
+   "valid_packing": false
+  },
+  "5": {
+   "n_points": 21,
+   "n_roots": 4,
+   "roots_deg": [
+    64.383602,
+    81.416075,
+    130.485676,
+    158.803174
+   ],
+   "best_min_nonstructural": 1.074365816,
+   "gamma_deg": 64.38360199531516,
+   "alpha_deg": 60,
+   "worst_pair": [
+    6,
+    9
+   ],
+   "valid_packing": true
+  },
+  "6": {
+   "n_points": 25,
+   "n_roots": 5,
+   "roots_deg": [
+    54.565952,
+    66.543523,
+    109.966394,
+    131.303709,
+    167.500682
+   ],
+   "best_min_nonstructural": 1.186679349,
+   "gamma_deg": 54.56595158082874,
+   "alpha_deg": 60,
+   "worst_pair": [
+    16,
+    19
+   ],
+   "valid_packing": true
+  },
+  "7": {
+   "n_points": 29,
+   "n_roots": 6,
+   "roots_deg": [
+    47.360595,
+    56.219971,
+    95.177075,
+    111.548411,
+    144.105198,
+    164.965946
+   ],
+   "best_min_nonstructural": 1.263613526,
+   "gamma_deg": 47.36059486345305,
+   "alpha_deg": 60,
+   "worst_pair": [
+    23,
+    26
+   ],
+   "valid_packing": true
+  },
+  "8": {
+   "n_points": 33,
+   "n_roots": 7,
+   "roots_deg": [
+    41.842302,
+    48.652779,
+    83.955388,
+    96.814232,
+    126.704066,
+    143.902041,
+    170.596985
+   ],
+   "best_min_nonstructural": 1.319172489,
+   "gamma_deg": 41.842301997047734,
+   "alpha_deg": 180,
+   "worst_pair": [
+    11,
+    14
+   ],
+   "valid_packing": true
+  }
+ },
+ "general_chain_search": {
+  "2": {
+   "best_min_nonstructural": 0.5992421021467423,
+   "chord_error": 9.946424084361638e-08,
+   "worst_pair": [
+    5,
+    7
+   ],
+   "n_points": 9,
+   "valid": false
+  },
+  "3": {
+   "best_min_nonstructural": 0.5907216654059613,
+   "chord_error": 9.999999983634211e-08,
+   "worst_pair": [
+    5,
+    8
+   ],
+   "n_points": 13,
+   "valid": false
+  },
+  "4": {
+   "best_min_nonstructural": 0.8973166265707937,
+   "chord_error": 9.998257710641667e-08,
+   "worst_pair": [
+    11,
+    14
+   ],
+   "n_points": 17,
+   "valid": false
+  },
+  "5": {
+   "best_min_nonstructural": 1.0739271749597146,
+   "chord_error": 9.999998895615647e-08,
+   "worst_pair": [
+    13,
+    16
+   ],
+   "n_points": 21,
+   "valid": true
+  }
+ },
+ "structural_obstructions_to_6": {
+  "double_apex_scheme": "geometrically impossible: the common neighbourhood of two spheres is a circle and a graph on a circle has chromatic number <= 3",
+  "palette_obstruction": [
+   {
+    "distance": 0.5,
+    "circle_radius": 0.9682458365518543,
+    "max_common_neighbours": 5,
+    "can_force_equality_in_5_colouring": true
+   },
+   {
+    "distance": 1.0,
+    "circle_radius": 0.8660254037844386,
+    "max_common_neighbours": 5,
+    "can_force_equality_in_5_colouring": true
+   },
+   {
+    "distance": 1.2,
+    "circle_radius": 0.8,
+    "max_common_neighbours": 4,
+    "can_force_equality_in_5_colouring": true
+   },
+   {
+    "distance": 1.4142135623730951,
+    "circle_radius": 0.7071067811865475,
+    "max_common_neighbours": 4,
+    "can_force_equality_in_5_colouring": true
+   },
+   {
+    "distance": 1.5,
+    "circle_radius": 0.6614378277661477,
+    "max_common_neighbours": 3,
+    "can_force_equality_in_5_colouring": false
+   },
+   {
+    "distance": 1.632993161855452,
+    "circle_radius": 0.5773502691896258,
+    "max_common_neighbours": 3,
+    "can_force_equality_in_5_colouring": false
+   },
+   {
+    "distance": 1.8,
+    "circle_radius": 0.4358898943540673,
+    "max_common_neighbours": 2,
+    "can_force_equality_in_5_colouring": false
+   },
+   {
+    "distance": 2.0,
+    "circle_radius": 0.0,
+    "max_common_neighbours": 0,
+    "can_force_equality_in_5_colouring": false
+   }
+  ],
+  "link_circle_witness": {
+   "max_over_positions_of_min_distance_to_T": 0.5772717315196463,
+   "argmax_angle": 5.236144827762079,
+   "feasible": false,
+   "note": "the best possible witness point is at distance 0.577272 from the nearest vertex of T_j, which is < 1"
+  },
+  "k4_common_neighbour": {
+   "side_length": 2.0,
+   "circumradius": 1.224744871391589,
+   "circumradius_exact": "sqrt(6)/2",
+   "equals_one": false,
+   "theorem": "no sphere of a marble graph can be tangent to all four vertices of a K4, so the 'two apexes over a K4' 5-colour equality gadget does not exist"
+  },
+  "k4_forcing_mechanism": {
+   "mechanism": "K4 = four mutually tangent spheres; a sphere tangent to all four would be forced onto the fifth colour in every 5-colouring, so two such spheres would be forced equal",
+   "obstruction": "Theorem C: the only point equidistant from the four vertices of a unit regular tetrahedron is its circumcentre, at distance sqrt(6)/4 < 1",
+   "possible": false
+  },
+  "randomised_search": {
+   "trials": 3000,
+   "max_chi": 4,
+   "chi_histogram": {
+    "4": 3000
+   },
+   "smallest_by_chi": {
+    "4": {
+     "n": 12,
+     "edges": 28
+    }
+   }
+  }
+ },
+ "nechushtan_splice_family": {
+  "results": [
+   {
+    "phi": 1.6769695980749568,
+    "min_distance": 0.5863019699779283,
+    "n_unit": 26,
+    "n_below": 7,
+    "chi": 5,
+    "overlaps": [
+     [
+      1,
+      10,
+      0.6341992999912106
+     ],
+     [
+      2,
+      8,
+      0.6341992999912099
+     ],
+     [
+      3,
+      8,
+      0.6341992999912104
+     ],
+     [
+      4,
+      10,
+      0.6341992999912106
+     ],
+     [
+      5,
+      10,
+      0.5863019699779283
+     ],
+     [
+      7,
+      8,
+      0.5863019699779289
+     ],
+     [
+      8,
+      10,
+      0.5977912478906586
+     ]
+    ]
+   },
+   {
+    "phi": 5.724195441154601,
+    "min_distance": 0.5863019699779285,
+    "n_unit": 26,
+    "n_below": 7,
+    "chi": 5,
+    "overlaps": [
+     [
+      1,
+      7,
+      0.6341992999912106
+     ],
+     [
+      2,
+      5,
+      0.6341992999912102
+     ],
+     [
+      3,
+      5,
+      0.6341992999912105
+     ],
+     [
+      4,
+      7,
+      0.6341992999912106
+     ],
+     [
+      5,
+      7,
+      0.5977912478906586
+     ],
+     [
+      5,
+      10,
+      0.5863019699779289
+     ],
+     [
+      7,
+      8,
+      0.5863019699779285
+     ]
+    ]
+   }
+  ],
+  "n_roots": 2
+ },
+ "one_point_splice_superseded": {
+  "best_min_nonstructural": 0.5313963682064552,
+  "worst_pair": [
+   1,
+   10
+  ],
+  "chi": 5,
+  "alpha": 5.040510879759623,
+  "variant": 2,
+  "valid": false,
+  "coordinates": [
+   [
+    -0.5,
+    -0.5,
+    0.0
+   ],
+   [
+    -0.5520363311936646,
+    0.2712303787632109,
+    0.12118704821337506
+   ],
+   [
+    -0.27073932905399556,
+    -0.5386222675916218,
+    0.6359789360470031
+   ],
+   [
+    0.5,
+    -0.5,
+    0.0
+   ],
+   [
+    0.0,
+    0.29889562394532926,
+    -0.3343138974691346
+   ],
+   [
+    -0.8333333333333334,
+    0.0,
+    -0.7993052538854531
+   ],
+   [
+    -0.08264630283748686,
+    -0.4790593954521672,
+    -0.3443645128275302
+   ],
+   [
+    0.0,
+    -0.5488956239453293,
+    -0.8646439833590452
+   ],
+   [
+    0.8333333333333334,
+    0.0,
+    -0.7993052538854531
+   ],
+   [
+    -1.021426359549842,
+    -0.600104384698475,
+    -0.021812012143519827
+   ],
+   [
+    -0.36450499643388534,
+    -1.3497544105913866,
+    0.05868122583725968
+   ]
+  ],
+  "labels": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "unit_pairs": [
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    1,
+    6
+   ],
+   [
+    1,
+    8
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    6
+   ],
+   [
+    2,
+    7
+   ],
+   [
+    2,
+    10
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    3,
+    7
+   ],
+   [
+    3,
+    10
+   ],
+   [
+    3,
+    11
+   ],
+   [
+    4,
+    5
+   ],
+   [
+    4,
+    8
+   ],
+   [
+    4,
+    9
+   ],
+   [
+    5,
+    6
+   ],
+   [
+    5,
+    8
+   ],
+   [
+    5,
+    9
+   ],
+   [
+    6,
+    7
+   ],
+   [
+    6,
+    8
+   ],
+   [
+    6,
+    10
+   ],
+   [
+    7,
+    10
+   ],
+   [
+    7,
+    11
+   ],
+   [
+    8,
+    9
+   ],
+   [
+    10,
+    11
+   ]
+  ]
+ },
+ "one_point_splice_two_parameter": {
+  "best_min_nonstructural": 0.5994675703064793,
+  "alpha": 1.550782868033221,
+  "psi": 5.779599990344463,
+  "worst_pair": [
+   1,
+   10
+  ],
+  "chi": 5,
+  "n_contacts": 25,
+  "extra_contacts": [],
+  "valid": false,
+  "coordinates": [
+   [
+    -0.5,
+    -0.5,
+    0.0
+   ],
+   [
+    -0.8355493359582913,
+    -0.8785514181286421,
+    -0.3216626102317291
+   ],
+   [
+    -0.2995110130581887,
+    -0.8022320113747355,
+    0.5190741289055455
+   ],
+   [
+    0.5,
+    -0.5,
+    0.0
+   ],
+   [
+    0.0,
+    0.29889562394532926,
+    -0.33431389746913454
+   ],
+   [
+    -0.8333333333333334,
+    0.0,
+    -0.7993052538854531
+   ],
+   [
+    -0.8429088806117413,
+    -0.02562731770048704,
+    0.20032045080695693
+   ],
+   [
+    0.0,
+    -0.5488956239453293,
+    -0.8646439833590452
+   ],
+   [
+    0.8333333333333334,
+    0.0,
+    -0.7993052538854531
+   ],
+   [
+    -0.020808303017250784,
+    -0.29916928123297437,
+    -0.2990045280450894
+   ],
+   [
+    0.060063871500170674,
+    0.12719901125651076,
+    0.6019226446766711
+   ]
+  ],
+  "labels": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "edges": [
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    1,
+    6
+   ],
+   [
+    1,
+    8
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    6
+   ],
+   [
+    2,
+    7
+   ],
+   [
+    2,
+    10
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    3,
+    7
+   ],
+   [
+    3,
+    10
+   ],
+   [
+    3,
+    11
+   ],
+   [
+    4,
+    5
+   ],
+   [
+    4,
+    8
+   ],
+   [
+    4,
+    9
+   ],
+   [
+    5,
+    6
+   ],
+   [
+    5,
+    8
+   ],
+   [
+    5,
+    9
+   ],
+   [
+    6,
+    7
+   ],
+   [
+    6,
+    8
+   ],
+   [
+    6,
+    10
+   ],
+   [
+    7,
+    10
+   ],
+   [
+    7,
+    11
+   ],
+   [
+    8,
+    9
+   ],
+   [
+    10,
+    11
+   ]
+  ]
+ },
+ "one_point_splice_certificate": {
+  "theorem": "the one-point tritetrahedral splice (two-parameter family) admits no overlap-free realisation",
+  "method": "interval arithmetic (mpmath.iv) over a complete adaptive cover of the parameter square [0,2pi)^2",
+  "certified_upper_bound_min_nonstructural_distance": 0.9285934064667146,
+  "argmax_cell": [
+   4.4505895925855405,
+   4.581489286485115,
+   1.5707963267948966,
+   1.7016960206944713
+  ],
+  "witness_pair": [
+   1,
+   3
+  ],
+  "cells_certified": 13554,
+  "undecided_cells": 0,
+  "structural_edge_max_deviation": 7.849166006949067e-29
+ },
+ "nechushtan_graph": {
+  "name": "Nechushtan graph (exact 3D embedding)",
+  "n_points": 10,
+  "n_edges": 26,
+  "chromatic_number": 5,
+  "unit_distance_pairs": 26,
+  "n_overlapping_pairs": 7,
+  "min_separation": 0.5863019699779287,
+  "overlapping_pairs": [
+   [
+    [
+     5,
+     10
+    ],
+    0.5863019699779287
+   ],
+   [
+    [
+     7,
+     8
+    ],
+    0.5863019699779287
+   ],
+   [
+    [
+     5,
+     7
+    ],
+    0.5977912478906585
+   ],
+   [
+    [
+     1,
+     7
+    ],
+    0.6341992999912106
+   ],
+   [
+    [
+     2,
+     5
+    ],
+    0.6341992999912106
+   ],
+   [
+    [
+     3,
+     5
+    ],
+    0.6341992999912106
+   ],
+   [
+    [
+     4,
+     7
+    ],
+    0.6341992999912106
+   ]
+  ],
+  "labels": [
+   "v1",
+   "v2",
+   "v3",
+   "v4",
+   "v5",
+   "v6",
+   "v7",
+   "v8",
+   "v9",
+   "v10"
+  ],
+  "edges": [
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    1,
+    6
+   ],
+   [
+    1,
+    8
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    6
+   ],
+   [
+    2,
+    7
+   ],
+   [
+    2,
+    10
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    3,
+    7
+   ],
+   [
+    3,
+    9
+   ],
+   [
+    3,
+    10
+   ],
+   [
+    4,
+    5
+   ],
+   [
+    4,
+    8
+   ],
+   [
+    4,
+    9
+   ],
+   [
+    5,
+    6
+   ],
+   [
+    5,
+    8
+   ],
+   [
+    5,
+    9
+   ],
+   [
+    6,
+    7
+   ],
+   [
+    6,
+    8
+   ],
+   [
+    6,
+    10
+   ],
+   [
+    7,
+    9
+   ],
+   [
+    7,
+    10
+   ],
+   [
+    8,
+    9
+   ],
+   [
+    9,
+    10
+   ]
+  ],
+  "forcing_structure": {
+   "k4_subgraphs": [
+    [
+     1,
+     4,
+     5,
+     8
+    ],
+    [
+     1,
+     5,
+     6,
+     8
+    ],
+    [
+     2,
+     3,
+     7,
+     10
+    ],
+    [
+     2,
+     6,
+     7,
+     10
+    ],
+    [
+     3,
+     7,
+     9,
+     10
+    ],
+    [
+     4,
+     5,
+     8,
+     9
+    ]
+   ],
+   "number_of_proper_4_colourings": 0,
+   "pairs_equal_in_every_4_colouring": "vacuous: there is no proper 4-colouring at all",
+   "tritetrahedral_A": [
+    [
+     1,
+     5,
+     6,
+     8
+    ],
+    [
+     1,
+     4,
+     5,
+     8
+    ],
+    [
+     4,
+     5,
+     8,
+     9
+    ]
+   ],
+   "tritetrahedral_B": [
+    [
+     2,
+     3,
+     7,
+     10
+    ],
+    [
+     2,
+     6,
+     7,
+     10
+    ],
+    [
+     3,
+     7,
+     9,
+     10
+    ]
+   ],
+   "shared_pair": [
+    6,
+    9
+   ],
+   "outer_paths": {
+    "A": [
+     6,
+     1,
+     4,
+     9
+    ],
+    "B": [
+     6,
+     2,
+     3,
+     9
+    ]
+   },
+   "forcing": "gadget A forces colour(6) = colour(4); gadget B forces colour(6) = colour(3); 3 and 4 are adjacent, so no proper 4-colouring exists"
+  },
+  "conclusion": "5-chromatic unit-distance graph in R^3 but NOT a marble graph: 7 non-edge pairs have distance < 1 (minimum 0.586301969978). Khalladi (2026) shows all realizations are congruent up to relabeling, so no overlap-free realization exists; hence the 6-chromatic unit-distance graphs built from Nechushtan clamps (de Grey 2020, de Grey-Haugstrup 2022, Khalladi 2026) cannot be marble graphs either."
+ },
+ "raiskii": {
+  "graph": "Raiskii graph (8 vertices, 18 edges)",
+  "max_edge_error": 3.5962214983698004e-08,
+  "chi": 5,
+  "min_pairwise_distance": 0.09779126247888138,
+  "min_non_edge_distance": 0.09779126247888138,
+  "valid_packing": false,
+  "note": "the realisation is rigid; two of its vertices lie 0.098 apart, so the classical Raiskii spindle is NOT a packing of congruent spheres"
+ },
+ "moser_spindle": {
+  "graph": "Moser spindle (7 vertices, 11 edges)",
+  "chi": 4,
+  "min_pairwise_distance": 0.4574271077563381,
+  "valid_packing": false,
+  "note": "unit-distance graph with chi = 4, but it overlaps itself: not a packing of congruent spheres"
+ },
+ "modern_6_chromatic_witnesses": [
+  {
+   "graph": "Shukla 2026: 108-vertex tetrahedron-free 6-chromatic unit-distance graph in R^3",
+   "n": 108,
+   "edges": 590,
+   "min_pairwise_distance": 0.009288015,
+   "pairs_below_1": 1503,
+   "valid_packing": false,
+   "note": "coordinates in Q(sqrt5)^3, checked in exact integer arithmetic; the graph is 6-chromatic but its spheres overlap, so it is not a packing"
+  },
+  {
+   "graph": "de Grey-Haugstrup 2022: 47-vertex 6-chromatic unit-distance graph in R^3",
+   "n": 47,
+   "edges": 146,
+   "min_pairwise_distance": 0.102201721,
+   "pairs_below_1": 375,
+   "valid_packing": false,
+   "note": "the 6-chromaticity is a literature result; the point set overlaps heavily, so it is not a packing"
+  }
+ ],
+ "chain_optimum_table": {
+  "102": [
+   0.715229,
+   0.665832,
+   0.638003,
+   0.593407,
+   0.556648,
+   0.523318,
+   0.569988,
+   0.580739
+  ],
+  "106": [
+   0.664433,
+   0.621803,
+   0.609791,
+   0.593407,
+   0.556648,
+   0.523318,
+   0.569996,
+   0.580739
+  ],
+  "110": [
+   0.63676,
+   0.609343,
+   0.589716,
+   0.578718,
+   0.556648,
+   0.522912,
+   0.569973,
+   0.580739
+  ],
+  "115": [
+   0.593407,
+   0.593407,
+   0.575856,
+   0.56012,
+   0.550792,
+   0.523318,
+   0.569213,
+   0.579938
+  ],
+  "120": [
+   0.556648,
+   0.556648,
+   0.556648,
+   0.551876,
+   0.539372,
+   0.523111,
+   0.549776,
+   0.556648
+  ],
+  "130": [
+   0.523318,
+   0.523318,
+   0.523318,
+   0.523318,
+   0.523117,
+   0.522288,
+   0.51861,
+   0.523188
+  ],
+  "140": [
+   0.57,
+   0.569979,
+   0.570015,
+   0.569205,
+   0.549659,
+   0.523305,
+   0.521991,
+   0.534265
+  ],
+  "143": [
+   0.580739,
+   0.580739,
+   0.580739,
+   0.579919,
+   0.556648,
+   0.52318,
+   0.534251,
+   0.546293
+  ]
+ },
+ "crowd_threshold": {
+  "90": 0.848172,
+  "95": 0.912446,
+  "100": 0.974179,
+  "104": 1.016541,
+  "105": 1.027319,
+  "110": 1.08206,
+  "120": 1.193967,
+  "130": 1.305906,
+  "140": 1.413167
+ },
+ "literature_range": "5 <= chi_unit(3) <= 9, exact value open (Maehara 2007 lower bound; Kertesz 1994 upper bound)"
+}

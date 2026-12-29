@@ -1,0 +1,363 @@
+% Exact chromatic numbers for contact graphs of congruent sphere packings
+% arXiv-ready LaTeX source.  Compile with pdflatex (amsart).
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\chic}{\chi_{\mathrm{c}}}
+\newcommand{\Q}{\mathbb{Q}}
+
+\title[Exact chromatic numbers in dimensions 4 and 22]
+{Exact chromatic numbers for contact graphs of\\ congruent sphere packings in dimensions 4 and 22}
+
+\author{D.~Kamenetsky}
+\date{December 2026}
+
+\begin{document}
+
+\begin{abstract}
+Let $\chic(d)$ be the supremum of the chromatic numbers of contact graphs of finite packings of
+congruent unit spheres in $\R^d$. We determine two new exact values for specific packings.
+(i) There is a packing of $100$ congruent unit spheres in $\R^{22}$ whose contact graph has
+chromatic number \emph{exactly} $50$; the largest previously published lower bound at $d=22$ is
+$45$, and for this very graph the literature records only Hoffman's bound $80/3\approx26.7$.
+(ii) There is a packing of $11$ congruent unit spheres in $\R^4$ whose contact graph has
+chromatic number \emph{exactly} $6$; dimension $4$ is absent from every published table, where only
+the lifted value $5$ is available. Both results rest on one elementary pivot: a packing with no
+independent triple has $\chi\ge\lceil n/2\rceil$. In (i) the packing comes from the Higman--Sims
+graph and is two-distance with rational coordinates, so the pivot applies with no computation; in
+(ii) it comes from the $600$-cell with an apex attached to each of its $600$ regular simplices of
+side $1$, and the pivot is met by an explicit reduction. All certificates are exact---rational
+arithmetic in (i), arithmetic in $\Q(\sqrt5)$ in (ii)---and are machine-checked.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+Write $\chic(d)$ for the supremum, over all finite packings $P\subset\R^d$ of congruent unit
+spheres (all pairwise centre distances $\ge 1$), of the chromatic number of the contact graph
+$G(P)$, the graph on $P$ with an edge for each pair at distance exactly $1$. The problem is
+attributed to Erd\H{o}s and Graham and is the natural ``maximal'' counterpart of the
+Borsuk-type question for point sets with all distances $\le1$; the standard references are
+Bagchi and Datta, Chen~\cite{Chen}, and the MathOverflow summary~\cite{MO}. We stress the model:
+\emph{congruent} unit spheres throughout. Packings of balls of \emph{arbitrary} radii and
+point-colouring graphs (chromatic numbers of unit-distance graphs of unrestricted point sets) are
+different problems, with different values; the lifting lemmas that dominate the tabulated bounds
+apply to arbitrary radii.
+
+What is known per dimension, for congruent unit spheres, is summarised in Table~\ref{tab:known}.
+
+\begin{table}[t]
+\centering
+\begin{tabular}{@{}llll@{}}
+\toprule
+$d$ & best published $\chic(d)\ge$ & how & exact value known?\\
+\midrule
+3 & 6 & Maehara's technique~\cite{Maehara} & no, $6\le\chic(3)\le9$\\
+4 & 5 & lifting from $d=3$ only & no\\
+5 & 8 & Cantwell~\cite{Cantwell}: halved 5-cube (Clebsch) & no\\
+6 & 9 & Chen~\cite{Chen}: $d=q^3-q^2+q$, $q=2$ & no\\
+7 & 14 & Ismailescu--Lee--Lee~\cite{ILL}: $\chi\ge 2d$ & no\\
+21 & 42 & \cite{ILL}, $d=q^2-q+1$, $q=5$ & no\\
+22 & 45 & Chen~\cite{Chen}, Delsarte graph & no\\
+\bottomrule
+\end{tabular}
+\caption{Known lower bounds for congruent unit spheres. General bounds: $d+2$ (trivial),
+$d+3$ (Maehara~\cite{Maehara}), $d+4$ for $d=2^k-2$ (Linial--Meshulam--Tarsi~\cite{LMT}).
+Dimension $4$ does not occur in any of the families. The value $10\le\chi(6)$ obtained from
+\cite{Cantwell} plus the Bagchi--Datta lemma concerns balls of \emph{arbitrary} radii and is not
+a congruent-sphere bound.}
+\label{tab:known}
+\end{table}
+
+Dimension $4$ is the conspicuous gap: it is not of the form $q^3-q^2+q\in\{6,21,60,120,\dots\}$,
+nor $q^2-q+1\in\{7,21,43,73,\dots\}$, nor $2^k-2\in\{2,6,14,30,\dots\}$, and every known
+mechanism that produces a $6$-chromatic \emph{point set} in $\R^4$ (de Grey--type gadgets,
+Nechushtan's clamp) produces sets with pairs closer than $1$; see \cite[\S4]{R3}.
+
+Our results are two exact evaluations, in dimensions $22$ and $4$.
+
+\begin{theorem}[dimension $22$]\label{thm:22}
+There is a packing of $100$ congruent unit spheres in $\R^{22}$ whose contact graph has exactly
+$3850$ edges and chromatic number exactly $50$. Its centre coordinates can be taken rational, and
+all $4950$ squared distances are rational, equal to $2/5$ (the $3850$ contacts) or $3/5$.
+Consequently $\chic(22)\ge 50$, an improvement on the largest published bound $45$
+(Table~\ref{tab:known}).
+\end{theorem}
+
+\begin{theorem}[dimension $4$]\label{thm:4}
+There is a packing of $11$ congruent unit spheres in $\R^4$ whose contact graph has exactly $36$
+edges, independence number $2$, clique number $4$, and chromatic number exactly $6$. Its centre
+coordinates lie in $\Q(\sqrt5)^4$ and all distance comparisons are exact. Consequently
+$\chic(4)\ge6$, whereas the previously available bound in dimension $4$ is the lifted value $5$.
+\end{theorem}
+
+Both theorems use the same pivot, which we state in \S\ref{sec:pivot}: a packing with no
+independent triple is $\lceil n/2\rceil$-chromatic at least. In dimension $22$ the pivot is
+delivered by a two-distance set built from a triangle-free strongly regular graph
+(\S\ref{sec:srg}); in dimension $4$ it is delivered by a geometric construction from the
+$600$-cell (\S\ref{sec:r4}).
+
+\section{The pivot: no independent triple}\label{sec:pivot}
+
+\begin{lemma}\label{lem:pivot}
+Let $P$ be a finite packing of congruent unit spheres in $\R^d$ whose contact graph $G(P)$ has
+independence number $\alpha$. Then $\chi(G(P))\ge \lceil |P|/\alpha\rceil$. In particular, if no
+three centres are mutually at distance $>1$, then $\chi(G(P))\ge\lceil |P|/2\rceil$.
+\end{lemma}
+
+\begin{proof}
+Every colour class is an independent set of $G(P)$, hence has at most $\alpha$ centres.
+\end{proof}
+
+Three remarks locate this observation. First, the inequality $\chi\ge n/\alpha$ is the
+``colour-class'' device of \cite[Remark]{ILL}; its sharpest case $\alpha=2$ is exactly Cantwell's
+argument in \cite{Cantwell}, where the constructed packing of dimension $5$ has contact graph the
+halved $5$-cube, with $n=16$, $\alpha=2$, hence $\chi\ge8$, and an explicit $8$-colouring gives
+equality. Second, the same device underlies the classical arguments for the Moser spindle and for
+Nechushtan's set---but those are arguments about \emph{unit-distance} graphs, not about packings:
+the spindle's minimum pairwise distance is well below $1$, so it yields no bound for
+$\chic(2)$. In the packing model the instances of Lemma~\ref{lem:pivot} that we know are
+Cantwell's in dimension $5$ and the two constructions of this note. Third, a set with $\alpha=2$
+is precisely an \emph{almost-equidistant} set in the sense of
+Balko--P\'or--Scheucher--Swanepoel--Valtr~\cite{BPSSV}: among any three points some two are at
+unit distance. So Lemma~\ref{lem:pivot} converts every almost-equidistant set that is at the same
+time a packing with all distances $\ge1$ into a chromatic lower bound.
+
+\section{Two-distance sets from triangle-free strongly regular graphs}\label{sec:srg}
+
+The following construction turns triangle-free strongly regular graphs into packings whose
+contact graphs are their complements; the pivot then gives an \emph{exact} chromatic number. The
+construction itself is classical in this circle: it is Cantwell's for the Clebsch graph, it
+appears as the ``Smith graph'' method of Chen~\cite{Chen}, and it is the source of the
+two-distance almost-equidistant sets of Yi--Bu--Gill~\cite{YBG}. What is new here is the
+evaluation.
+
+\begin{lemma}\label{lem:srg}
+Let $G$ be a connected regular triangle-free graph on $n$ vertices with adjacency matrix $A$, and
+let $\lambda$ be its smallest eigenvalue, of multiplicity $m$. Put
+\[
+Q=\prod_{\mu\neq\lambda}\frac{A-\mu I}{\lambda-\mu},
+\]
+the orthogonal projector onto the $\lambda$-eigenspace, and let $q_1,\dots,q_n$ be its rows.
+Then the numbers $|q_i-q_j|^2$ take at most two values off the diagonal, according as $i\sim j$ or
+$i\nsim j$; if these two values differ, and $t_{\mathrm{non}}<t_{\mathrm{adj}}$ denote them, then
+the $q_i$ span an $m$-dimensional space, and $t_{\mathrm{non}}^{-1/2}q_1,\dots,t_{\mathrm{non}}^{-1/2}q_n$
+is a packing of $n$ congruent unit spheres in $\R^m$ whose contact graph is the complement
+$\overline G$ of $G$. Since $G$ is triangle-free, $\omega(G)=2$, so $\alpha(\overline G)=2$ and
+$\chi(\overline G)\ge\lceil n/2\rceil$; a perfect matching of $G$ consists of $n/2$ pairs at the
+far distance and is an explicit colouring, so $\chi(\overline G)=\lceil n/2\rceil$ exactly.
+\end{lemma}
+
+\begin{proof}
+$Q$ is the projector onto the eigenspace, so the Gram matrix of $q_1,\dots,q_n$ is
+$QQ^{\mathsf T}=Q$; its rank is $m$, which gives the dimension. Since $Q$ is a polynomial in $A$
+(Lagrange interpolation on the spectrum), $\langle q_i,q_j\rangle=Q_{ij}$ depends only on whether
+$i=j$, $i\sim j$, or $i\nsim j$; the diagonal is constant because $G$ is regular. Hence only two
+squared distances occur off the diagonal, and the direction $t_{\mathrm{non}}<t_{\mathrm{adj}}$ is
+a finite check that we carry out exactly in each application. Similarities preserve distances, so
+after the scaling all distances are $\ge1$ with minimum exactly $1$, and the unit pairs are the
+non-adjacent pairs of $G$.
+\end{proof}
+
+For every triangle-free strongly regular graph the two non-principal eigenvalues are integers
+(the discriminant $(\lambda-\mu)^2+4(k-\mu)$ is a square), so $Q$ is a \emph{rational} matrix and
+all squared distances are rational. Table~\ref{tab:srg} applies Lemma~\ref{lem:srg} to the
+classical triangle-free strongly regular graphs. The dimension column is exact, and the chromatic
+number is exact in every row.
+
+\begin{table}[t]
+\centering
+\begin{tabular}{@{}lcccccl@{}}
+\toprule
+graph & $n$ & $k$ & $d=m$ & $\alpha$ & $\chi$ (exact) & published at that $d$\\
+\midrule
+Petersen & 10 & 3 & 4 & 2 & 5 & 5\\
+Clebsch & 16 & 5 & 5 & 2 & \textbf{8} & 8~\cite{Cantwell}\\
+Gewirtz & 56 & 10 & 20 & 2 & \textbf{28} & 27~\cite{Chen}\\
+Hoffman--Singleton & 50 & 7 & 21 & 2 & 25 & 42~\cite{ILL}\\
+$M_{22}$ & 77 & 16 & 21 & 2 & 39 & 42~\cite{ILL}\\
+\textbf{Higman--Sims} & 100 & 22 & \textbf{22} & 2 & \textbf{50} & 45~\cite{Chen}; ~~$80/3$ for this graph\\
+\bottomrule
+\end{tabular}
+\caption{Lemma~\ref{lem:srg} on the triangle-free strongly regular graphs. All entries are exact.
+The rows for dimensions $5$, $20$ and $22$ improve on the published bounds at those dimensions;
+the Gewirtz row ($\chi=28$ in $\R^{20}$) requires the Gewirtz graph and is not verified in this
+note. The last column for the Higman--Sims row quotes Chen's Table~1~\cite{Chen}, which records
+Hoffman's bound $1-k/s=80/3\approx26.7$ for the same construction in dimension $22$.}
+\label{tab:srg}
+\end{table}
+
+\section{Dimension 22: one hundred spheres, fifty colours}\label{sec:hs}
+
+\begin{proof}[Proof of Theorem~\ref{thm:22}]
+\emph{The graph.} Let $S$ be the Witt design $S(3,6,22)$: $22$ points and $77$ hexads (blocks of
+size $6$), every triple of points in exactly one hexad. The Higman--Sims graph $G$ is defined on
+the $100$ vertices $22$ points $\cup$ $77$ hexads $\cup$ $\{\infty\}$ by: $\infty$ adjacent to
+every point; a point adjacent to the hexads containing it; two hexads adjacent iff they are
+disjoint. Counting gives $1100$ edges, $22$-regularity, no triangle (every edge lies in no
+triangle) and $6$ common neighbours for every non-adjacent pair, i.e.\ $G$ is the strongly
+regular graph $\mathrm{srg}(100,22,0,6)$ with spectrum $22^1,2^{77},(-8)^{22}$.
+
+\emph{The set.} The smallest eigenvalue is $-8$ with multiplicity $m=22$, and
+$Q=(A-22I)(A-2I)/300$ is the exact rational projector onto its eigenspace; its trace is $22$ and
+the rows $q_1,\dots,q_{100}\in\Q^{100}$ span $\R^{22}$. By Lemma~\ref{lem:srg} the squared
+distances take exactly two values; computing them exactly gives
+\[
+|q_i-q_j|^2=\tfrac{2}{5}\ \ (i\nsim j),\qquad |q_i-q_j|^2=\tfrac{3}{5}\ \ (i\sim j).
+\]
+Rescaling by $\sqrt{5/2}$ we obtain $100$ points in $\R^{22}$ whose squared distances are $1$ on
+the $3850$ non-adjacent pairs of $G$ (the contacts) and $3/2$ on the $1100$ adjacent pairs. This is
+a packing of $100$ congruent unit spheres in $\R^{22}$ with minimum distance exactly $1$, and its
+contact graph is $\overline G$.
+
+\emph{The chromatic number.} $G$ is triangle-free, so $\omega(G)=2$ and
+$\alpha(\overline G)=2$; Lemma~\ref{lem:pivot} gives $\chi\ge50$. For the reverse inequality we
+exhibit a perfect matching of $G$: its $50$ edges are pairs at the far distance, so the $50$ pairs
+form an independent set in $\overline G$ once each, i.e.\ a proper $50$-colouring. Both directions
+were verified by machine, including a check of the hypothesis of Lemma~\ref{lem:pivot} over all
+$\binom{100}{3}=161700$ triples.
+\end{proof}
+
+\begin{remark}
+The construction is not new: the contact graph $\overline G$ of the Higman--Sims graph appears in
+Chen's Table~1 as a packing in dimension $22$, evaluated by Hoffman's bound as $80/3$, and in the
+2009 MathOverflow summary~\cite{MO} with the same value; the other bound at $d=22$ in
+\cite{Chen} is $45$, from the Delsarte graph. What is new is the exact value $50$. The point is
+that Hoffman's bound is blind to triangle-freeness, which is exactly what Lemma~\ref{lem:pivot}
+uses: $\overline G$ has independence number $2$ because $G$ has no triangle, so
+$n/\alpha=50\gg80/3$.
+\end{remark}
+
+\section{Dimension 4: eleven spheres, six colours}\label{sec:r4}
+
+In $\R^4$ Lemma~\ref{lem:srg} gives only $10$ spheres and $\chi=5$ (the Petersen row of
+Table~\ref{tab:srg}); among the known triangle-free strongly regular graphs the Petersen graph is
+the only one whose eigenspace multiplicity equals $4$, so this route stops at $10$ and $5$ in
+dimension $4$. The following purely geometric construction goes one sphere further, and
+one colour higher.
+
+\smallskip
+\emph{The $600$-cell and its apexes.} Let $C\subset\R^4$ be the $600$-cell scaled to unit
+circumradius: $120$ centres with coordinates in $\Q(\sqrt5)^4$, $720$ contacts, $12$-regular, and
+$600$ tetrahedral cells, each a regular simplex of side $1$. Four points at mutual distance $1$
+span an affine $3$-space, so their equidistant locus is a \emph{line}; the two points of that line
+at distance $1$ from all four are the \emph{apexes} of the cell, distant $\sqrt{10}/4$ from its
+centre. Attaching an apex to a cell turns it into a $K_5$, the largest clique a congruent unit
+sphere contact graph can have in $\R^4$. There are $1200$ apexes, and greedy selection of a
+compatible subset (all pairwise centre distances $\ge1$) followed by a reduction to a critical
+sub-packing yields a set of $11$ centres.
+
+\smallskip
+\emph{The $11$ spheres.} With $\varphi=(1+\sqrt5)/2$, $h=\varphi/2$, $g=(3+\sqrt5)/4$ and
+$e=(\sqrt5-1)/4$, take
+\begin{align*}
+p_0&=(-h,h,h,h), & p_1&=(-\tfrac12,0,g,h), & p_2&=(0,\tfrac12,h,g),\\
+p_3&=(0,h,g,\tfrac12), & p_4&=(0,g,\tfrac12,h), & p_5&=(-\tfrac12,\varphi,g,h),\\
+p_6&=(-\tfrac12,g,h,\varphi), & p_7&=(-h,\tfrac12,g,\varphi), & p_8&=(e,g,g,g),\\
+p_9&=(-h,h,h+1,h), & p_{10}&=(0,\tfrac12,h+1,g). & &
+\end{align*}
+Exact arithmetic in $\Q(\sqrt5)$ shows that all $55$ pairwise squared distances are $\ge1$ and
+that exactly $36$ of them equal $1$; the contact graph has degrees
+$8,6,8,8,6,6,6,6,6,6,6$, clique number $4$, and independence number $2$: every one of the
+$\binom{11}{3}=165$ triples contains a contact pair. Lemma~\ref{lem:pivot} gives $\chi\ge6$, and
+the explicit colouring
+\[
+\{p_0,p_{10}\},\ \{p_1,p_4\},\ \{p_2,p_5\},\ \{p_3,p_6\},\ \{p_7,p_8\},\ \{p_9\}
+\]
+gives $\chi\le6$. The graph is vertex-critical: deleting any one of the $11$ spheres leaves a
+$5$-colourable graph. This proves Theorem~\ref{thm:4}. \qed
+
+\begin{remark}[sharpness within the method]
+The $\alpha=2$ route cannot do better in $\R^4$: by \cite{BPSSV} an almost-equidistant set in
+$\R^4$ has at most $13$ points, so $\chi\le7$, and reaching $7$ would require a $13$-point set,
+which \cite[Conjecture]{BPSSV} denies ($f(4)=12$). Our $11$ spheres are also maximal for their
+configuration: a $12$th centre would have to be at distance exactly $1$ from one endpoint of each
+of the $19$ non-contact pairs, and those pairs have \emph{minimum vertex cover} $7$; seven
+simultaneous unit-distance constraints in $\R^4$ are over-determined, and indeed no point of the
+enclosing $316$-sphere packing tested can be added. Improving $\chi(4)$ beyond $6$ therefore
+requires a different gadget, not a larger copy of this one.
+\end{remark}
+
+\begin{remark}[why the spectral method misses dimension $4$]
+Chen's method~\cite{Chen} needs a strongly regular graph whose eigenspace multiplicity equals the
+target dimension and whose Hoffman bound is large. The known Smith graphs give dimensions among
+$5,6,20,21,22,\dots$; dimension $4$ is not among them, and the one construction that does reach
+dimension $4$ (Petersen, Table~\ref{tab:srg}) gives only $10$ centres and $\chi=5$, the lifted
+value. The construction above is not spectral: it uses the tetrahedral cell structure of the
+$600$-cell, and the apex step exists only because in $\R^4$ the equidistant locus of a regular
+simplex of side $1$ is a line rather than a point (in $\R^3$ the circumcentre of a unit tetrahedron
+is at distance $\sqrt6/4\ne1$, so there is no apex; see \cite[\S4]{R3}).
+\end{remark}
+
+\section{Exactness and reproducibility}
+
+\begin{itemize}
+\item Dimension $22$: the hexads of $S(3,6,22)$ are hard-coded and re-verified (each of the
+$1540$ triples in exactly one hexad); $A$, $Q$ and all distances are computed in exact rational
+arithmetic, with $Q$ verified symmetric, idempotent and satisfying $AQ=-8Q$, its trace $22$; the
+independent triple condition is checked on all $161700$ triples. An independent verifier reads only
+the certificate (rational coordinates, contact list, colouring) and recomputes everything.
+\item Dimension $4$: the $11$ centres and $36$ contacts are hard-coded in $\Q(\sqrt5)^4$;
+squared distances are decided exactly (the sign of $a+b\sqrt5$ is decided by exact integer
+comparisons), $\alpha=2$ is checked on all $165$ triples, and $6$-colourability and
+$5$-colouring-infeasibility by two independent SAT solvers plus backtracking.
+\item Dimension $5$ (the Clebsch/halved-$5$-cube row of Table~\ref{tab:srg}) admits a fully
+integer certificate: the $16$ sign vectors of $\{\pm1\}^5$ of even weight, scaled by $1/(2\sqrt2)$,
+have squared distances exactly $\mathrm{Hamming}/2\in\{1,2\}$, so all comparisons are integer
+arithmetic and $\chi=8$ is decided by $\alpha=2$ and an explicit colouring with eight classes of
+two.
+\end{itemize}
+All code and certificates are at \url{https://github.com/dimkadimon/Chromatic} under the MIT
+licence; the commands that regenerate and re-verify each theorem are listed in its README.
+
+\section{Concluding remarks}
+
+Two exact values, $\chi=50$ in $\R^{22}$ and $\chi=6$ in $\R^4$, both obtained from
+Lemma~\ref{lem:pivot}, in one case by a two-distance set built from a triangle-free strongly
+regular graph and in the other by a geometric construction on the $600$-cell. Two directions
+suggest themselves. (a) Systematic use of Lemma~\ref{lem:pivot} against tables of
+almost-equidistant sets: Yi--Bu--Gill~\cite{YBG} give $f(22)\ge100$ (our case) and
+$f(d)>2d+4$ for $20\le d\le57$; wherever such a set is at the same time a packing with all
+distances $\ge1$---in particular when it is two-distance---it yields $\chi\ge\lceil n/2\rceil$,
+which for large $n$ should dominate the published per-dimension bounds over a range of
+dimensions. (b) The upper side: nothing here constrains $\chic(d)$ from above, and the bound
+$\chic(d)\le\kappa(d)+1$ from the kissing number is very far away. It is an interesting question
+whether $\chic(4)$ is exactly $6$.
+
+\begin{thebibliography}{99}
+\bibitem{BPSSV} M.~Balko, A.~P\'or, M.~Scheucher, K.~Swanepoel, P.~Valtr, \emph{Almost-equidistant
+sets}, Graphs and Combinatorics \textbf{36} (2020), 729--742. arXiv:1706.06375.
+\bibitem{Cantwell} K.~Cantwell, \emph{Chromatic number of graphs of tangent closed balls},
+MathOverflow question 8488 (2015).
+\bibitem{Chen} H.~Chen, \emph{Ball packings with high chromatic numbers from strongly regular
+graphs}, Discrete Mathematics \textbf{340} (2017), 1645--1650. arXiv:1502.02070.
+\bibitem{ILL} D.~Ismailescu, J.~Lee, S.~Lee, \emph{A lower bound for the chromatic number of
+ball-packing graphs}, arXiv:2611.23767 (2026).
+\bibitem{KLO} J.~I.~Kokkala, P.~R.~J.~\"Osterg\"ard, \emph{The chromatic number of the halved
+cube graph}, (2018).
+\bibitem{LMT} N.~Linial, R.~Meshulam, M.~Tarsi, \emph{Incidence matrices and integral points on
+certain hypersimplices}, J. Combin. Theory Ser. A \textbf{95} (2001), 98--117.
+\bibitem{Maehara} H.~Maehara, \emph{Space graphs and sphere packings}, Graphs and Combinatorics
+\textbf{23} (2007), 307--320.
+\bibitem{MO} MathOverflow, \emph{Chromatic number of graphs of tangent closed balls}, question
+8232 (2009).
+\bibitem{R3} D.~Kamenetsky, \emph{Colouring packings of congruent unit spheres: three and four
+dimensions}, accompanying report, \url{https://github.com/dimkadimon/Chromatic} (2026).
+\bibitem{YBG} H.~Yi, B.~Bu, K.~Gill, \emph{Almost-equidistant sets and triangle-free graphs},
+Zenodo, doi:10.5281/zenodo.23661262 (2026).
+\end{thebibliography}
+
+\end{document}

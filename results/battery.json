@@ -1,0 +1,178 @@
+[
+ {
+  "name": "icosahedron (edge 1)",
+  "n": 12,
+  "edges": 30,
+  "min_distance": 1.0,
+  "chi": 4,
+  "clique_lb": 3,
+  "height_greedy": 4,
+  "max_higher_neighbours": 4,
+  "is_packing": true
+ },
+ {
+  "name": "13-sphere kissing cluster (cuboct.)",
+  "n": 13,
+  "edges": 12,
+  "min_distance": 0.7071067811865476,
+  "chi": 2,
+  "clique_lb": 2,
+  "height_greedy": 2,
+  "max_higher_neighbours": 1,
+  "is_packing": false
+ },
+ {
+  "name": "cuboctahedron alone (edge 1)",
+  "n": 12,
+  "edges": 12,
+  "min_distance": 0.7071067811865476,
+  "chi": 2,
+  "clique_lb": 2,
+  "height_greedy": 2,
+  "max_higher_neighbours": 1,
+  "is_packing": false
+ },
+ {
+  "name": "tetrahedron K4",
+  "n": 4,
+  "edges": 6,
+  "min_distance": 0.9999999999999999,
+  "chi": 4,
+  "clique_lb": 4,
+  "height_greedy": 4,
+  "max_higher_neighbours": 1,
+  "is_packing": true
+ },
+ {
+  "name": "octahedron (edge 1)",
+  "n": 6,
+  "edges": 12,
+  "min_distance": 0.9999999999999999,
+  "chi": 3,
+  "clique_lb": 3,
+  "height_greedy": 3,
+  "max_higher_neighbours": 4,
+  "is_packing": true
+ },
+ {
+  "name": "truncated tetrahedron-ish (FCC 2x2x2)",
+  "n": 13,
+  "edges": 36,
+  "min_distance": 0.9999999999999999,
+  "chi": 4,
+  "clique_lb": 4,
+  "height_greedy": 4,
+  "max_higher_neighbours": 4,
+  "is_packing": true
+ },
+ {
+  "name": "HCP 2x2x2 (fixed)",
+  "n": 18,
+  "edges": 27,
+  "min_distance": 0.7637626158259734,
+  "chi": 3,
+  "clique_lb": 3,
+  "height_greedy": 4,
+  "max_higher_neighbours": 2,
+  "is_packing": false
+ },
+ {
+  "name": "BCC 2x2x2",
+  "n": 54,
+  "edges": 125,
+  "min_distance": 1.0,
+  "chi": null,
+  "clique_lb": null,
+  "height_greedy": 2,
+  "max_higher_neighbours": 4,
+  "is_packing": true
+ },
+ {
+  "name": "Moser spindle (2D, in a plane)",
+  "n": 7,
+  "edges": 11,
+  "min_distance": 0.4574271077563382,
+  "chi": 4,
+  "clique_lb": 3,
+  "height_greedy": 4,
+  "max_higher_neighbours": 0,
+  "is_packing": false
+ },
+ {
+  "name": "Moser-Raiskii spindle (3D)",
+  "n": 14,
+  "edges": 39,
+  "min_distance": 0.0,
+  "chi": 5,
+  "clique_lb": 4,
+  "height_greedy": null,
+  "max_higher_neighbours": null,
+  "is_packing": false
+ },
+ {
+  "name": "RSA box=4.0 seed=0",
+  "n": 30,
+  "edges": 0,
+  "min_distance": 1.0069571259739618,
+  "chi": 1,
+  "clique_lb": 1,
+  "height_greedy": 1,
+  "max_higher_neighbours": 0,
+  "is_packing": true
+ },
+ {
+  "name": "RSA box=4.0 seed=1",
+  "n": 30,
+  "edges": 0,
+  "min_distance": 1.0114131569555531,
+  "chi": 1,
+  "clique_lb": 1,
+  "height_greedy": 1,
+  "max_higher_neighbours": 0,
+  "is_packing": true
+ },
+ {
+  "name": "RSA box=4.5 seed=0",
+  "n": 30,
+  "edges": 0,
+  "min_distance": 1.0050835111291023,
+  "chi": 1,
+  "clique_lb": 1,
+  "height_greedy": 1,
+  "max_higher_neighbours": 0,
+  "is_packing": true
+ },
+ {
+  "name": "RSA box=4.5 seed=1",
+  "n": 30,
+  "edges": 0,
+  "min_distance": 1.0100257908403873,
+  "chi": 1,
+  "clique_lb": 1,
+  "height_greedy": 1,
+  "max_higher_neighbours": 0,
+  "is_packing": true
+ },
+ {
+  "name": "RSA box=5.0 seed=0",
+  "n": 30,
+  "edges": 0,
+  "min_distance": 1.020114820082626,
+  "chi": 1,
+  "clique_lb": 1,
+  "height_greedy": 1,
+  "max_higher_neighbours": 0,
+  "is_packing": true
+ },
+ {
+  "name": "RSA box=5.0 seed=1",
+  "n": 30,
+  "edges": 0,
+  "min_distance": 1.000650074372302,
+  "chi": 1,
+  "clique_lb": 1,
+  "height_greedy": 1,
+  "max_higher_neighbours": 0,
+  "is_packing": true
+ }
+]
